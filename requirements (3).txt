@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+httpx
+Pillow
+python-multipart
+gradio_client
+huggingface_hub
